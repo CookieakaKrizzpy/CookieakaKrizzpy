@@ -37,4 +37,15 @@ Auf meinem eigenen Server laufen meine Projekte in Docker-Containern, im interne
 
 ---
 
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=CookieakaKrizzpy&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats">
+</p>
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=CookieakaKrizzpy&theme=nord&no-frame=true&margin-w=5&margin-h=5" alt="GitHub Trophies">
+</p>
+
+---
+
 Mehr über mich: [dantedi.de](https://dantedi.de)

@@ -4,61 +4,37 @@
   <img src="DanteDiLogo.jpeg?v=2" alt="DanteDi Logo" width="150">
 </p>
 
-Manchmal läuft es erst nach ein paar Fehlermeldungen richtig. Dann läuft es aber.  
-Auf eigenem Server, in eigenen Containern, mit echten Nutzern.
-
 **Anwendungsentwickler (IHK) · seit 07.07.2026**
+
+Nach über zehn Jahren im Einzelhandel habe ich am BFW Nürnberg zum Fachinformatiker für Anwendungsentwicklung umgeschult.
 
 ---
 
 ## Projekte
 
-**Discord Bot**  
-Produktivsystem mit Abo-Modell und bezahlenden Nutzern. Läuft 24/7 auf eigenem Dedicated Server hinter nginx und Authelia.
+**Cookie Bot** (C# / .NET)  
+Discord-Bot mit Web-Dashboard und 16 Modulen, öffentlich nutzbar unter [discord.dantedi.de](https://discord.dantedi.de). Server-Admins richten die Module im Dashboard oder direkt in Discord ein. Vieles selbst umgesetzt, KI-Unterstützung vor allem beim Testen und gegen Ende.
 
-**Discord Dashboard**  
-Web-Dashboard zum Bot — Konfiguration und Verwaltung außerhalb von Discord, ebenfalls hinter Authelia geschützt.
+**Briefly** (Python)  
+Liest Briefe aus Fotos oder Scans mit einer lokalen KI aus, sortiert sie ein und erinnert an Fristen. Alles läuft lokal, nichts wird hochgeladen.
 
-**Webmail**  
-Eigener Webmail-Client (Node/Svelte) für dantedi.de — kein Reskin einer Standardlösung, sondern von Grund auf selbst gebaut.
+**IHK-Abschlussprojekt** (Python / FastAPI, React, Docker)  
+Ein Web-Dashboard, umgesetzt im Rahmen der IHK-Abschlussprüfung.
 
-**GameServer**  
-Palworld und weitere Game-Server im selben Stack, inkl. eigenem Status- und Verwaltungsdashboard. Öffentlich erreichbar unter gameserver.dantedi.de.
-
-**dantedi.de**  
-Eigener Dedicated Server — selbst aufgesetzt, selbst gewartet. nginx auf dem Host, alles andere in Docker. Secrets via Infisical, tägliche und wöchentliche Backups.
+**Eigener Server** (Docker)  
+Auf meinem eigenen Server laufen meine Projekte in Docker-Containern, im internen Netzwerk und nach außen abgesichert. Vieles selbst umgesetzt, KI-Unterstützung vor allem beim Testen und gegen Ende.
 
 ---
 
 ## Stack
 
-| | |
-|---|---|
-| Sprachen | C#, TypeScript/JavaScript, Python |
-| Frontend | React, Next.js |
-| Backend | Node.js/Express, .NET |
-| Infrastruktur | Linux, Docker, nginx, iptables |
-| Tools | Authelia, Infisical, MySQL, PostgreSQL |
+- C# und Python (Grundkenntnisse)
+- Testen und Prüfen von Code, auch mit KI-Unterstützung
+- Git / GitHub
+- Docker
+- SAP S/4HANA Basis (zertifiziert)
+- MS Office
 
 ---
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CookieakaKrizzpy&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats">
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=CookieakaKrizzpy&theme=nord&no-frame=true&margin-w=5&margin-h=5" alt="GitHub Trophies">
-</p>
-
----
-
-## Wie ich arbeite
-
-Ich lerne durch echte Projekte, nicht durch Tutorials.  
-Bugs sind kein Problem — sie sind ein Hinweis.  
-Theorie kommt nach dem ersten Absturz.
-
----
-
-[![Website](https://img.shields.io/badge/Website-dantedi.de-355443?style=for-the-badge&logo=google-chrome&logoColor=white)](https://dantedi.de)
+Mehr über mich: [dantedi.de](https://dantedi.de)

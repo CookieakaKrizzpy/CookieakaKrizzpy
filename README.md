@@ -15,7 +15,7 @@ Nach über zehn Jahren im Einzelhandel habe ich am BFW Nürnberg zum Fachinforma
 **Cookie Bot** (C# / .NET)  
 Discord-Bot mit Web-Dashboard und 16 Modulen, öffentlich nutzbar unter [discord.dantedi.de](https://discord.dantedi.de). Server-Admins richten die Module im Dashboard oder direkt in Discord ein. Vieles selbst umgesetzt, KI-Unterstützung vor allem beim Testen und gegen Ende.
 
-**Briefly** (Python)  
+**[Briefly](https://github.com/CookieakaKrizzpy/Briefly4U)** (Python)  
 Liest Briefe aus Fotos oder Scans mit einer lokalen KI aus, sortiert sie ein und erinnert an Fristen. Alles läuft lokal, nichts wird hochgeladen.
 
 **IHK-Abschlussprojekt** (Python / FastAPI, React, Docker)  
